@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0f766e" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="stylesheet" href="./styles.css" />
+    <title>Plataforma GovTech Neurodiversidad</title>
+  </head>
+  <body>
+    <header class="topbar">
+      <h1>Plataforma GovTech Neurodiversidad</h1>
+      <p class="subtitle">MVP Demo para aula inclusiva</p>
+    </header>
+
+    <nav class="tabs" aria-label="Módulos principales">
+      <button class="tab is-active" data-tab="rutinas">Rutinas</button>
+      <button class="tab" data-tab="reloj">Reloj</button>
+      <button class="tab" data-tab="bitacora">Bitácora</button>
+      <button class="tab" data-tab="puntaje">Puntaje</button>
+      <button class="tab" data-tab="biblioteca">Biblioteca</button>
+    </nav>
+
+    <main>
+      <section id="rutinas" class="panel is-active"></section>
+      <section id="reloj" class="panel"></section>
+      <section id="bitacora" class="panel"></section>
+      <section id="puntaje" class="panel"></section>
+      <section id="biblioteca" class="panel"></section>
+    </main>
+
+    <footer class="footer">
+      <small>
+        ARASAAC (referencia para pictogramas) · Licencia CC BY-NC-SA
+      </small>
+    </footer>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

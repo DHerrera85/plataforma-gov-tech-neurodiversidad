@@ -1,0 +1,35 @@
+{
+  "rutinas": [
+    {
+      "nombre": "Ingreso y anticipación",
+      "turno": "Mañana",
+      "pasos": ["Saludo visual", "Agenda del día", "Actividad breve"]
+    },
+    {
+      "nombre": "Cierre con transición",
+      "turno": "Tarde",
+      "pasos": ["Resumen con pictogramas", "Pausa guiada", "Salida ordenada"]
+    }
+  ],
+  "bitacora": [
+    {
+      "fecha": "02/03/2026",
+      "nota": "Se aplicó rutina de anticipación con buen nivel de participación."
+    }
+  ],
+  "metricas": {
+    "secuenciasAplicadas": 12
+  },
+  "biblioteca": [
+    {
+      "titulo": "Ciencias Naturales en Lectura Fácil",
+      "nivel": "Primaria",
+      "url": "https://www.educ.ar/"
+    },
+    {
+      "titulo": "Prácticas Inclusivas en el Aula",
+      "nivel": "Secundaria",
+      "url": "https://www.argentina.gob.ar/educacion"
+    }
+  ]
+}
